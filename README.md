@@ -7,3 +7,4 @@ It will include a Task name, Task description, List of Task, Buttons to Create, 
 
 ## Back-End Plan
 SQLite database for keeping tasks.
+API integration to Apple Push Notification service
